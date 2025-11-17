@@ -1,0 +1,59 @@
+{
+  "semantic_similarity": {
+    "agency_new_york": {
+      "reference": "Yes, Lumon has an agency location in Michigan! \n\nWe have an office located at:\n\n**220 Jefferson Ave, Detroit, MI**\n\n**Contact Information:**\n- Phone: +1-313-555-8249\n- Operating Hours: 9:00 AM - 6:00 PM\n\nFeel free to reach out to our Detroit location for assistance with real estate services in Michigan.",
+      "scores": [
+        0.9968821596291078,
+        0.9899622263704766,
+        0.9900620285831692
+      ],
+      "mean": 0.9923021381942512,
+      "std": 0.003238820503230964,
+      "suggested_threshold": 0.7919697810963813
+    },
+    "conversation_boston_initial": {
+      "reference": "# Properties in Boston\n\nI found **3 available properties** in Boston for you:\n\n## 1. Cozy Apartment in Boston\n- **Address:** 1806 Pine Rd, Boston\n- **Price:** $1,241,490.32\n- **Type:** Apartment\n- **Bedrooms/Bathrooms:** 1 bed, 1 bath\n- **Size:** 324 sq m\n- **Year Built:** 1994\n- **Features:** Home office, fireplace, rooftop terrace, garage, garden\n- **Description:** This comfortable apartment offers modern living with style and practicality in a desirable Boston location.\n\n## 2. Stylish House in Boston\n- **Address:** 8220 Maple Blvd, Boston\n- **Price:** $1,038,918.83\n- **Type:** House\n- **Bedrooms/Bathrooms:** 2 beds, 2 baths\n- **Size:** 86 sq m\n- **Year Built:** 1975\n- **Features:** Pet-friendly, garage, smart home system, balcony, pool access, gym\n- **Description:** A stylish home perfect for those seeking comfort and convenience with modern amenities.\n\n## 3. Spacious Townhouse in Boston\n- **Address:** 5930 Maple Blvd, Boston\n- **Price:** $994,758.24\n- **Type:** Townhouse\n- **Bedrooms/Bathrooms:** 5 beds, 3 baths\n- **Size:** 245 sq m\n- **Year Built:** 1968\n- **Features:** Air conditioning, gym, garage\n- **Description:** A spacious townhouse offering comfort and practicality in a desirable Boston area.\n\n**Market Insight:** The average Boston property price is $760,000, with properties spending a median of 40 days on the market. The market trend is currently rising.",
+      "scores": [
+        0.9785398135424922,
+        0.9675489443075624,
+        0.9857449230123487
+      ],
+      "mean": 0.9772778936208012,
+      "std": 0.007481877735472097,
+      "suggested_threshold": 0.77403915544605
+    },
+    "conversation_boston_refined": {
+      "reference": "# Properties in Boston with at least 3 Bedrooms\n\nBased on your requirement for at least 3 bedrooms, I found **1 property** in Boston that meets your criteria:\n\n## Spacious Townhouse in Boston\n- **Address:** 5930 Maple Blvd, Boston\n- **Price:** $994,758.24\n- **Type:** Townhouse\n- **Bedrooms/Bathrooms:** 5 beds, 3 baths\n- **Size:** 245 sq m\n- **Year Built:** 1968\n- **Features:** Air conditioning, gym, garage\n- **Description:** A spacious townhouse offering comfort and convenience in a desirable Boston area. This property combines style and practicality for modern living.\n\n---\n\nUnfortunately, the other two properties previously shown (the 1-bedroom apartment and 2-bedroom house) do not meet your minimum requirement of 3 bedrooms.\n\nWould you like me to help you with any additional information about this townhouse, or would you like to explore properties in other locations?",
+      "scores": [
+        0.974450014908349,
+        0.9828116892691964,
+        0.9803201653298895
+      ],
+      "mean": 0.9791939565024784,
+      "std": 0.003505296874865916,
+      "suggested_threshold": 0.7795600119266792
+    },
+    "faq_buying_process": {
+      "reference": "# How to Buy a Property Through Lumon\n\nHere's our straightforward buying process:\n\n## Step 1: Find a Property\n- Browse available listings on our platform\n- Contact one of our local agents for personalized assistance\n\n## Step 2: Schedule a Viewing\n- Click the \"Book a Visit\" button on the listing page, or contact an agent directly\n- Most agents are available Monday through Saturday, 9:00 AM - 6:00 PM\n- Virtual tours and 3D walkthroughs are also available for some properties\n\n## Step 3: Get Pre-Approved for Financing\n- Secure mortgage pre-approval before making an offer to strengthen your position\n- We partner with national and local lenders offering competitive options including fixed-rate, variable-rate, FHA, and VA loans\n- Our agents can connect you with verified loan officers and provide resources for first-time homebuyers\n\n## Step 4: Submit an Offer\n- Work with your agent to submit an offer on the property\n\n## Step 5: Complete the Purchase Process\nOnce your offer is accepted, we'll guide you through:\n- Purchase agreement signing\n- Property inspection and appraisal\n- Loan finalization\n- Title transfer and escrow deposits\n- Final closing paperwork\n\n## Need Help?\nOur customer support team is here to assist:\n- **Email:** support@realestateco.com\n- **Phone:** +1-800-555-9012 (Monday-Friday, 9:00 AM - 6:00 PM EST)\n- **Live chat:** Available on our website",
+      "scores": [
+        0.9826975712725642,
+        0.9809957448894497,
+        0.9806834802361213
+      ],
+      "mean": 0.9814589321327117,
+      "std": 0.0008850790896902549,
+      "suggested_threshold": 0.7845467841888971
+    },
+    "apartments_seattle": {
+      "reference": "# Seattle Apartments Available\n\nBased on our Lumon Real Estate listings, here are the apartments currently available in Seattle:\n\n## 1. Contemporary Apartment in Seattle\n**Address:** 6232 Cedar Ln, Seattle\n- **Price:** $811,531.39\n- **Bedrooms/Bathrooms:** 2 bed, 1 bath\n- **Size:** 305 sq m\n- **Year Built:** 1992\n- **Features:** Garage, hardwood floors, air conditioning, deck, garden, home office\n- **Description:** This stylish apartment offers comfortable living with modern amenities and practical features perfect for contemporary living.\n\n## 2. Bright Apartment in Seattle\n**Address:** 9742 Maple Blvd, Seattle\n- **Price:** $279,394.00\n- **Bedrooms/Bathrooms:** 1 bed, 1 bath\n- **Size:** 272 sq m\n- **Year Built:** 2002\n- **Features:** Fireplace, hardwood floors, EV charger, pool access, rooftop terrace, community pool\n- **Description:** A bright and welcoming apartment combining style with practicality, featuring modern conveniences including an EV charger.\n\n---\n\n**Seattle Market Snapshot:** The average apartment price in Seattle is $870,000, with an average size of 97 sq m. The market trend is currently stable, with properties spending an average of 41 days on the market.\n\nWould you like more information about any of these apartments or would you like to schedule a viewing?",
+      "scores": [
+        0.9781839488336183,
+        0.9799668967141716,
+        0.9755322151193715
+      ],
+      "mean": 0.9778943535557204,
+      "std": 0.001821995111693078,
+      "suggested_threshold": 0.7804257720954972
+    }
+  }
+}
